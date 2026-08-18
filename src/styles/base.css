@@ -3,18 +3,85 @@
        Basado en biker-os-web/src/style.css y biker-os-app/src/styles/design-system.css
        ────────────────────────────────────────────────────────────── */
 
-    /* Glacial Indifference (self-hosted; antes vía fonts.cdnfonts.com) */
+    /* Glacial Indifference (self-hosted en /fonts) */
     @font-face {
       font-family: 'Glacial Indifference';
       font-style: normal;
       font-weight: 400;
-      src: local('Glacial Indifference'), url('../assets/fonts/GlacialIndifference-Regular.woff') format('woff');
+      src: local('Glacial Indifference'), url('/fonts/GlacialIndifference-Regular.woff') format('woff');
     }
     @font-face {
       font-family: 'Glacial Indifference';
       font-style: normal;
       font-weight: 700;
-      src: local('Glacial Indifference'), url('../assets/fonts/GlacialIndifference-Bold.woff') format('woff');
+      src: local('Glacial Indifference'), url('/fonts/GlacialIndifference-Bold.woff') format('woff');
+    }
+
+    /* Exo 2 (self-hosted en /fonts) */
+    @font-face {
+      font-family: 'Exo 2';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('/fonts/exo-2-latin-400-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Exo 2';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url('/fonts/exo-2-latin-500-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Exo 2';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('/fonts/exo-2-latin-600-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Exo 2';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('/fonts/exo-2-latin-700-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Exo 2';
+      font-style: normal;
+      font-weight: 800;
+      font-display: swap;
+      src: url('/fonts/exo-2-latin-800-normal.woff2') format('woff2');
+    }
+
+    /* Inter (self-hosted en /fonts) */
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('/fonts/inter-latin-400-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url('/fonts/inter-latin-500-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('/fonts/inter-latin-600-normal.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('/fonts/inter-latin-700-normal.woff2') format('woff2');
     }
 
     :root {
