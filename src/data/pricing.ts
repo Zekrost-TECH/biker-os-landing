@@ -47,8 +47,8 @@ export const pricingPlans: PricingPlan[] = [
     name: 'Esencial',
     description: 'Clubs pequeños y nuevos que empiezan a profesionalizarse.',
     delay: 1,
-    monthly: '79.900',
-    annual: '799.000',
+    monthly: '59.900',
+    annual: '599.000',
     period: '/mes',
     features: [
       { text: '25 miembros', available: true },
@@ -66,8 +66,8 @@ export const pricingPlans: PricingPlan[] = [
     description: 'Clubs establecidos con operación real de rodadas.',
     delay: 2,
     popular: true,
-    monthly: '149.900',
-    annual: '1.499.000',
+    monthly: '119.900',
+    annual: '1.199.000',
     period: '/mes',
     features: [
       { text: '50 miembros', available: true },
@@ -85,8 +85,8 @@ export const pricingPlans: PricingPlan[] = [
     name: 'Pro',
     description: 'Clubs grandes con administradores y datos que importan.',
     delay: 3,
-    monthly: '249.900',
-    annual: '2.499.000',
+    monthly: '219.900',
+    annual: '2.199.000',
     period: '/mes',
     features: [
       { text: '100 miembros', available: true },
@@ -104,8 +104,8 @@ export const pricingPlans: PricingPlan[] = [
     name: 'Empresarial',
     description: 'Clubs muy grandes, multi-ciudad o con patrocinios.',
     delay: 1,
-    monthly: '699.900',
-    annual: '6.999.000',
+    monthly: '649.900',
+    annual: '6.499.000',
     period: '/mes',
     features: [
       { text: '250 miembros', available: true },
