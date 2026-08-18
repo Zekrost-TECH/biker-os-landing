@@ -13,7 +13,7 @@ function Nav() {
     nav.classList.toggle("scrolled", window.scrollY > 50);
   };
   window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  requestAnimationFrame(onScroll);
 
   // ── Menú móvil ──
   const toggle = document.getElementById("mobileMenuToggle") as HTMLButtonElement | null;
@@ -56,7 +56,7 @@ function Nav() {
     });
   };
   window.addEventListener("scroll", updateActive, { passive: true });
-  updateActive();
+  requestAnimationFrame(updateActive);
 
   // ── Scroll suave con offset del nav ──
   document.querySelectorAll('a[href^="#"]').forEach((link) => {

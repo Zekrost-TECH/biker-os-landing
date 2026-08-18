@@ -15,8 +15,8 @@ export function Showcase(): NixTemplate {
     alt: "Pantalla de emergencia SOS en BikerOS",
     width: 413,
     height: 918,
-    widths: [343, 480, 640, 800],
-    sizes: "(max-width: 480px) 90vw, 413px",
+    widths: [343, 480, 640, 686, 800],
+    sizes: "(max-width: 1024px) 260px, 260px",
     class: "active",
   });
   const eventosShot = responsiveImg({
@@ -24,8 +24,8 @@ export function Showcase(): NixTemplate {
     alt: "Lista de rodadas en BikerOS",
     width: 343,
     height: 762,
-    widths: [343, 480, 640, 800],
-    sizes: "(max-width: 480px) 90vw, 343px",
+    widths: [343, 480, 640, 686, 800],
+    sizes: "(max-width: 1024px) 260px, 260px",
     class: "active",
   });
   const panelShot = responsiveImg({
@@ -33,8 +33,8 @@ export function Showcase(): NixTemplate {
     alt: "Dashboard de BikerOS",
     width: 343,
     height: 762,
-    widths: [343, 480, 640, 800],
-    sizes: "(max-width: 480px) 90vw, 343px",
+    widths: [343, 480, 640, 686, 800],
+    sizes: "(max-width: 1024px) 260px, 260px",
     class: "active",
   });
 

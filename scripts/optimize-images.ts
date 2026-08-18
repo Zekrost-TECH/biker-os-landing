@@ -10,7 +10,7 @@ import { readdir } from "node:fs/promises";
 import { resolve, join, basename, extname } from "node:path";
 
 const SCREENSHOTS_DIR = resolve(process.cwd(), "public", "images", "screenshots");
-const WIDTHS = [343, 480, 640, 800];
+const WIDTHS = [343, 480, 640, 686, 800];
 const QUALITY = 78;
 
 async function main() {

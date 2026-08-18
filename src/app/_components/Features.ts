@@ -16,8 +16,8 @@ export function Features(): NixTemplate {
     alt: "App BikerOS funcionando offline",
     width: 343,
     height: 762,
-    widths: [343, 480, 640, 800],
-    sizes: "(max-width: 480px) 90vw, 343px",
+    widths: [343, 480, 640, 686, 800],
+    sizes: "(max-width: 1024px) 260px, 260px",
   });
 
   const cards = featureCards
