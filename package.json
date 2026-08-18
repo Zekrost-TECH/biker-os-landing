@@ -1,23 +1,24 @@
 {
   "name": "biker-os-landing",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "check": "astro check"
+    "dev": "nix-js-kit dev",
+    "build": "rm -rf dist && bun run scripts/optimize-images.ts && bun run scripts/gen-sitemap.ts && nix-js-kit build --lang es-CO && bun run scripts/copy-public.ts",
+    "preview": "nix-js-kit preview",
+    "start": "nix-js-kit start"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.3",
-    "@fontsource/exo-2": "^5.3.0",
-    "@fontsource/inter": "^5.3.0",
-    "@vercel/speed-insights": "^2.0.0",
-    "astro": "^7.1.6"
+    "@deijose/nix-js": "2.6.0",
+    "@deijose/nix-js-kit": "1.4.8",
+    "@vercel/speed-insights": "^2.0.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "typescript": "6"
+    "@types/node": "^26.2.0",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.0.0"
   }
 }

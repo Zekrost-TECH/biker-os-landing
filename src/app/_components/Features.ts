@@ -1,0 +1,66 @@
+// ============================================================================
+// Features — grid de funcionalidades + tarjeta grande "funciona sin internet"
+// ============================================================================
+
+import { raw } from "@deijose/nix-js-kit/content";
+import type { NixTemplate } from "@deijose/nix-js";
+import { featureCards, largeFeature } from "../_data/features";
+import { responsiveImg } from "../lib/responsive-img";
+
+const checkIcon =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+
+export function Features(): NixTemplate {
+  const loginShot = responsiveImg({
+    src: "/images/screenshots/login.webp",
+    alt: "App BikerOS funcionando offline",
+    width: 343,
+    height: 762,
+    widths: [343, 480, 640, 800],
+    sizes: "(max-width: 480px) 90vw, 343px",
+  });
+
+  const cards = featureCards
+    .map(
+      (feature, index) => `
+      <div class="feature-card reveal${index % 4 ? ` reveal-delay-${index % 4}` : ""}">
+        <div class="feature-icon${feature.iconClass ? ` ${feature.iconClass}` : ""}">${feature.icon}</div>
+        <h3>${feature.title}</h3>
+        <p>${feature.description}</p>
+      </div>
+    `,
+    )
+    .join("");
+
+  const largeList = largeFeature.listItems
+    .map((item) => `<li>${checkIcon} ${item}</li>`)
+    .join("");
+
+  return raw(`
+  <section class="features" id="funcionalidades">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Funcionalidades</div>
+        <h2>Todo lo que tu club necesita para rodar seguro y profesional</h2>
+        <p>Desde la app móvil para pilotos hasta el panel web para administradores. BikerOS conecta a toda la manada en un solo lugar.</p>
+      </div>
+      <div class="features-grid">
+        ${cards}
+        <div class="feature-card large reveal reveal-delay-3">
+          <div class="feature-content">
+            <div class="feature-icon">${largeFeature.icon}</div>
+            <h3>${largeFeature.title}</h3>
+            <p>${largeFeature.description}</p>
+            <ul class="showcase-list">
+              ${largeList}
+            </ul>
+          </div>
+          <div class="feature-visual">
+            ${loginShot}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  `);
+}

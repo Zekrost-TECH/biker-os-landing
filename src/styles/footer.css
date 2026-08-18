@@ -18,7 +18,7 @@
     }
     .footer-brand p {
       font-size: var(--text-sm);
-      color: var(--text-muted);
+      color: var(--text-secondary);
       line-height: 1.6;
       margin-bottom: var(--space-4);
     }
@@ -60,7 +60,7 @@
     }
     .footer-col a {
       font-size: var(--text-sm);
-      color: var(--text-muted);
+      color: var(--text-secondary);
       transition: color 0.2s var(--ease-out);
     }
     .footer-col a:hover {
@@ -73,7 +73,7 @@
       padding-top: var(--space-8);
       border-top: 1px solid var(--border);
       font-size: var(--text-sm);
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
     .footer-bottom a {
       color: var(--text-muted);
