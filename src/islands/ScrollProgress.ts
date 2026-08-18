@@ -6,7 +6,7 @@ import { html } from "@deijose/nix-js";
 
 function ScrollProgress() {
   const bar = document.getElementById("scrollProgress");
-  if (!bar) return null;
+  if (!bar) return html``;
 
   const onScroll = () => {
     const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;

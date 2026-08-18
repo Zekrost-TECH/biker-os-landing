@@ -6,6 +6,7 @@
 import { raw } from "@deijose/nix-js-kit/content";
 import type { NixTemplate } from "@deijose/nix-js";
 import { islandMarkerHtml } from "../lib/island-marker";
+import { responsiveImg } from "../lib/responsive-img";
 
 const signupCta = `
   <a href="/crear-club" class="btn btn-lg btn-primary" data-cta-signup>
@@ -20,6 +21,43 @@ const signupCta = `
 `;
 
 export function Hero(): NixTemplate {
+  const shots = [
+    responsiveImg({
+      src: "/images/screenshots/home.webp",
+      alt: "Dashboard de BikerOS",
+      width: 343,
+      height: 762,
+      widths: [343, 480, 640, 800],
+      sizes: "(max-width: 480px) 90vw, 343px",
+      priority: true,
+      class: "active",
+    }),
+    responsiveImg({
+      src: "/images/screenshots/eventos.webp",
+      alt: "Lista de rodadas",
+      width: 343,
+      height: 762,
+      widths: [343, 480, 640, 800],
+      sizes: "(max-width: 480px) 90vw, 343px",
+    }),
+    responsiveImg({
+      src: "/images/screenshots/sos.webp",
+      alt: "Emergencia SOS",
+      width: 343,
+      height: 762,
+      widths: [343, 480, 640, 800],
+      sizes: "(max-width: 480px) 90vw, 343px",
+    }),
+    responsiveImg({
+      src: "/images/screenshots/perfil.webp",
+      alt: "Perfil del piloto",
+      width: 343,
+      height: 762,
+      widths: [343, 480, 640, 800],
+      sizes: "(max-width: 480px) 90vw, 343px",
+    }),
+  ].join("\n            ");
+
   return raw(`
   <section class="hero" id="inicio">
     <div class="route-line">
@@ -94,10 +132,7 @@ export function Hero(): NixTemplate {
         <div class="phone" id="heroPhone">
           <div class="phone-notch"></div>
           <div class="phone-screen">
-            <img src="/images/screenshots/home.webp" alt="Dashboard de BikerOS" class="active" loading="eager" fetchpriority="high" />
-            <img src="/images/screenshots/eventos.webp" alt="Lista de rodadas" loading="lazy" />
-            <img src="/images/screenshots/sos.webp" alt="Emergencia SOS" loading="lazy" />
-            <img src="/images/screenshots/perfil.webp" alt="Perfil del piloto" loading="lazy" />
+            ${shots}
           </div>
         </div>
       </div>

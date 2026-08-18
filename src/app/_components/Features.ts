@@ -5,11 +5,21 @@
 import { raw } from "@deijose/nix-js-kit/content";
 import type { NixTemplate } from "@deijose/nix-js";
 import { featureCards, largeFeature } from "../_data/features";
+import { responsiveImg } from "../lib/responsive-img";
 
 const checkIcon =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
 export function Features(): NixTemplate {
+  const loginShot = responsiveImg({
+    src: "/images/screenshots/login.webp",
+    alt: "App BikerOS funcionando offline",
+    width: 343,
+    height: 762,
+    widths: [343, 480, 640, 800],
+    sizes: "(max-width: 480px) 90vw, 343px",
+  });
+
   const cards = featureCards
     .map(
       (feature, index) => `
@@ -46,7 +56,7 @@ export function Features(): NixTemplate {
             </ul>
           </div>
           <div class="feature-visual">
-            <img src="/images/screenshots/login.webp" alt="App BikerOS funcionando offline" loading="lazy" />
+            ${loginShot}
           </div>
         </div>
       </div>

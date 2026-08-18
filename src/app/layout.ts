@@ -36,7 +36,7 @@ const nav = `
   <nav class="nav" id="nav">
     <div class="container">
       <a href="/" class="nav-logo" aria-label="BikerOS inicio">
-        <img src="/images/BikerOS_Imagotipo_Negativo.webp" alt="BikerOS" height="48" />
+        <img src="/images/BikerOS_Imagotipo_Negativo.webp" alt="BikerOS" width="64" height="48" />
       </a>
       <div class="nav-links">
         <a href="#funcionalidades">Funcionalidades</a>
@@ -73,7 +73,7 @@ const footer = `
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="/" class="nav-logo" aria-label="BikerOS inicio">
-            <img src="/images/BikerOS_Imagotipo_Negativo.webp" loading="lazy" alt="BikerOS" height="48" />
+            <img src="/images/BikerOS_Imagotipo_Negativo.webp" loading="lazy" alt="BikerOS" width="64" height="48" />
           </a>
           <p>El sistema operativo para clubs de motos en Colombia. Organiza rodadas, protege a tu manada y construye el legado de tu club.</p>
           <div class="footer-social">

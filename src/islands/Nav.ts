@@ -7,7 +7,7 @@ import { html } from "@deijose/nix-js";
 
 function Nav() {
   const nav = document.getElementById("nav");
-  if (!nav) return null;
+  if (!nav) return html``;
 
   const onScroll = () => {
     nav.classList.toggle("scrolled", window.scrollY > 50);

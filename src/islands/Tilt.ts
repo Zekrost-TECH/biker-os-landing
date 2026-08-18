@@ -7,7 +7,7 @@ import { html } from "@deijose/nix-js";
 function Tilt() {
   const phone = document.getElementById("heroPhone") as HTMLElement | null;
   const visual = document.querySelector<HTMLElement>(".hero-visual");
-  if (!phone || !visual || !window.matchMedia("(pointer: fine)").matches) return null;
+  if (!phone || !visual || !window.matchMedia("(pointer: fine)").matches) return html``;
 
   visual.addEventListener("mousemove", (e) => {
     const rect = visual.getBoundingClientRect();

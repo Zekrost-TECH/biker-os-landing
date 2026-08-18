@@ -6,7 +6,7 @@ import { html } from "@deijose/nix-js";
 
 function Carousel() {
   const images = Array.from(document.querySelectorAll<HTMLImageElement>(".hero-visual .phone-screen img"));
-  if (images.length < 2) return null;
+  if (images.length < 2) return html``;
 
   let current = 0;
   setInterval(() => {

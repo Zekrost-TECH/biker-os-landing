@@ -6,7 +6,7 @@ import { html } from "@deijose/nix-js";
 
 function Counters() {
   const counters = Array.from(document.querySelectorAll("[data-count]"));
-  if (counters.length === 0) return null;
+  if (counters.length === 0) return html``;
 
   const observer = new IntersectionObserver(
     (entries) => {

@@ -6,7 +6,7 @@ import { html } from "@deijose/nix-js";
 
 function ScrollReveal() {
   const elements = Array.from(document.querySelectorAll(".reveal"));
-  if (elements.length === 0) return null;
+  if (elements.length === 0) return html``;
 
   const observer = new IntersectionObserver(
     (entries) => {

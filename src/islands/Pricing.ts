@@ -9,7 +9,7 @@ function Pricing() {
   const annualBtn = document.getElementById("annualBtn") as HTMLButtonElement | null;
   const amounts = Array.from(document.querySelectorAll<HTMLElement>(".pricing-price .amount"));
   const periods = Array.from(document.querySelectorAll<HTMLElement>(".pricing-price .period"));
-  if (!monthlyBtn || !annualBtn) return null;
+  if (!monthlyBtn || !annualBtn) return html``;
 
   let isAnnual = false;
 

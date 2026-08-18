@@ -6,7 +6,7 @@ import { html } from "@deijose/nix-js";
 
 function Faq() {
   const items = Array.from(document.querySelectorAll<HTMLElement>(".faq-item"));
-  if (items.length === 0) return null;
+  if (items.length === 0) return html``;
 
   items.forEach((item) => {
     const question = item.querySelector<HTMLElement>(".faq-question");

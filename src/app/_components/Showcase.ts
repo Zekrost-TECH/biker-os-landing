@@ -4,11 +4,40 @@
 
 import { raw } from "@deijose/nix-js-kit/content";
 import type { NixTemplate } from "@deijose/nix-js";
+import { responsiveImg } from "../lib/responsive-img";
 
 const checkIcon =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
 export function Showcase(): NixTemplate {
+  const sosShot = responsiveImg({
+    src: "/images/screenshots/sos.webp",
+    alt: "Pantalla de emergencia SOS en BikerOS",
+    width: 413,
+    height: 918,
+    widths: [343, 480, 640, 800],
+    sizes: "(max-width: 480px) 90vw, 413px",
+    class: "active",
+  });
+  const eventosShot = responsiveImg({
+    src: "/images/screenshots/eventos.webp",
+    alt: "Lista de rodadas en BikerOS",
+    width: 343,
+    height: 762,
+    widths: [343, 480, 640, 800],
+    sizes: "(max-width: 480px) 90vw, 343px",
+    class: "active",
+  });
+  const panelShot = responsiveImg({
+    src: "/images/screenshots/panel_admin.webp",
+    alt: "Dashboard de BikerOS",
+    width: 343,
+    height: 762,
+    widths: [343, 480, 640, 800],
+    sizes: "(max-width: 480px) 90vw, 343px",
+    class: "active",
+  });
+
   return raw(`
   <section class="showcase" id="showcase">
     <div class="container">
@@ -31,7 +60,7 @@ export function Showcase(): NixTemplate {
           <div class="phone">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img src="/images/screenshots/sos.webp" alt="Pantalla de emergencia SOS en BikerOS" class="active" loading="lazy" />
+              ${sosShot}
             </div>
           </div>
           <div class="showcase-badge danger">
@@ -54,7 +83,7 @@ export function Showcase(): NixTemplate {
           <div class="phone">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img src="/images/screenshots/eventos.webp" alt="Lista de rodadas en BikerOS" class="active" loading="lazy" />
+              ${eventosShot}
             </div>
           </div>
           <div class="showcase-badge cyan">
@@ -77,7 +106,7 @@ export function Showcase(): NixTemplate {
           <div class="phone">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img src="/images/screenshots/panel_admin.webp" alt="Dashboard de BikerOS" class="active" loading="lazy" />
+              ${panelShot}
             </div>
           </div>
         </div>

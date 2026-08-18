@@ -84,7 +84,6 @@ export const load: PageDataLoad = async () => {
   const headLinks = [
     `<style>${safeCss}</style>`,
     '<link rel="canonical" href="https://bikeros.co" />',
-    '<link rel="preload" as="image" href="/images/screenshots/home.webp" fetchpriority="high" />',
     // Favicons
     '<link rel="apple-touch-icon" sizes="57x57" href="/ico/apple-icon-57x57.png" />',
     '<link rel="apple-touch-icon" sizes="60x60" href="/ico/apple-icon-60x60.png" />',
@@ -119,8 +118,6 @@ export const load: PageDataLoad = async () => {
     '<meta name="twitter:title" content="BikerOS — El sistema operativo para clubes de motos en Colombia" />',
     '<meta name="twitter:description" content="Organiza rodadas, rastrea a tu manada con GPS en vivo y responde a emergencias SOS." />',
     '<meta name="twitter:image" content="https://bikeros.co/images/og-image.png" />',
-    // Contacto WhatsApp (el enlace base no lleva el texto; se completa en footer/nav)
-    `<link rel="preconnect" href="https://api.whatsapp.com" />`,
   ];
 
   return { headScripts, headLinks, site };

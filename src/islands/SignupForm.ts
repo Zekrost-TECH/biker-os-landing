@@ -12,7 +12,7 @@ interface SignupFormProps {
 
 function SignupForm({ apiUrl, adminUrl, turnstileSiteKey }: SignupFormProps) {
   const form = document.getElementById("signupForm") as HTMLFormElement | null;
-  if (!form) return null;
+  if (!form) return html``;
 
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   let turnstileToken: string | null = null;
