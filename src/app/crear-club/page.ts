@@ -4,6 +4,7 @@
 // ============================================================================
 
 import { html } from "@deijose/nix-js";
+import { raw } from "@deijose/nix-js-kit/content";
 import type { PageMetadata } from "@deijose/nix-js-kit";
 import { islandMarker } from "../lib/island-marker";
 import { site } from "../_data/site";
@@ -64,7 +65,7 @@ export default function CrearClubPage() {
         <div class="signup-benefits">
           <h3>Todo lo que incluye tu prueba</h3>
           <ul>
-            ${benefitsHtml}
+            ${raw(benefitsHtml)}
           </ul>
         </div>
 
@@ -101,11 +102,11 @@ export default function CrearClubPage() {
             <p class="field-error" id="err-password" hidden></p>
           </div>
 
-          ${site.turnstileSiteKey ? `
+          ${site.turnstileSiteKey ? raw(`
             <div class="form-group turnstile-wrap">
-              <div id="turnstileContainer" class="cf-turnstile" data-sitekey="${site.turnstileSiteKey}" data-theme="dark" data-size="normal"></div>
+              <div id="turnstileContainer"></div>
             </div>
-          ` : ""}
+          `) : raw("")}
 
           <div id="formError" class="form-error" role="alert" hidden></div>
 
