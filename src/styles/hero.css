@@ -175,8 +175,11 @@
       border-left: 3px solid var(--mc-sky-500);
       animation-delay: -3s;
     }
-    .float-card h4 {
+    .float-card .card-title {
+      font-family: var(--font-display);
       font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--text-primary);
       margin-bottom: var(--space-1);
       display: flex;
       align-items: center;

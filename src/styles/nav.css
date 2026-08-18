@@ -36,6 +36,10 @@
       height: 36px;
       flex-shrink: 0;
     }
+    .nav-logo img {
+      height: 48px;
+      width: auto;
+    }
     .nav-links {
       display: flex;
       align-items: center;

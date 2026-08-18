@@ -64,7 +64,7 @@ export function Showcase(): NixTemplate {
             </div>
           </div>
           <div class="showcase-badge danger">
-            <h5>Alerta activa</h5>
+            <span class="card-title">Alerta activa</span>
             <p>Daniela G. · Sin gasolina</p>
           </div>
         </div>
@@ -87,7 +87,7 @@ export function Showcase(): NixTemplate {
             </div>
           </div>
           <div class="showcase-badge cyan">
-            <h5>Próxima rodada</h5>
+            <span class="card-title">Próxima rodada</span>
             <p>Volcán del Totumo · 5 asistentes</p>
           </div>
         </div>

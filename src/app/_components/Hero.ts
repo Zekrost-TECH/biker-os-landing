@@ -109,24 +109,24 @@ export function Hero(): NixTemplate {
       </div>
       <div class="hero-visual">
         <div class="float-card float-card-sos">
-          <h4>
+          <span class="card-title">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/>
               <path d="M12 9v4"/>
               <path d="M12 17h.01"/>
             </svg>
             SOS activado
-          </h4>
+          </span>
           <p>Ubicación enviada a la manada</p>
         </div>
         <div class="float-card float-card-track">
-          <h4>
+          <span class="card-title">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0"/>
               <circle cx="12" cy="10" r="3"/>
             </svg>
             GPS en vivo
-          </h4>
+          </span>
           <p>3 pilotos cerca de ti</p>
         </div>
         <div class="phone" id="heroPhone">

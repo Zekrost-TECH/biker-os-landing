@@ -36,7 +36,7 @@ const nav = `
   <nav class="nav" id="nav">
     <div class="container">
       <a href="/" class="nav-logo" aria-label="BikerOS inicio">
-        <img src="/images/BikerOS_Imagotipo_Negativo.webp" alt="BikerOS" width="64" height="48" />
+        <img src="/images/BikerOS_Imagotipo_Negativo.webp" alt="BikerOS" width="196" height="58" />
       </a>
       <div class="nav-links">
         <a href="#funcionalidades">Funcionalidades</a>
@@ -73,7 +73,7 @@ const footer = `
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="/" class="nav-logo" aria-label="BikerOS inicio">
-            <img src="/images/BikerOS_Imagotipo_Negativo.webp" loading="lazy" alt="BikerOS" width="64" height="48" />
+            <img src="/images/BikerOS_Imagotipo_Negativo.webp" loading="lazy" alt="BikerOS" width="196" height="58" />
           </a>
           <p>El sistema operativo para clubs de motos en Colombia. Organiza rodadas, protege a tu manada y construye el legado de tu club.</p>
           <div class="footer-social">
@@ -85,7 +85,7 @@ const footer = `
           </div>
         </div>
         <div class="footer-col">
-          <h4>Producto</h4>
+          <h3>Producto</h3>
           <ul>
             <li><a href="#funcionalidades">Funcionalidades</a></li>
             <li><a href="#como-funciona">Cómo funciona</a></li>
@@ -94,7 +94,7 @@ const footer = `
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Legal</h4>
+          <h3>Legal</h3>
           <ul>
             <li><a href="https://politica-de-privacidad.bikeros.co/">Política de privacidad</a></li>
             <li><a href="https://politica-de-privacidad.bikeros.co/">Términos de servicio</a></li>
@@ -103,7 +103,7 @@ const footer = `
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Contacto</h4>
+          <h3>Contacto</h3>
           <ul>
             <li><a href="${site.whatsappUrl}" data-cta-whatsapp target="_blank" rel="noopener">WhatsApp</a></li>
             <li><a href="mailto:contacto@zekrost.com">contacto@zekrost.com</a></li>

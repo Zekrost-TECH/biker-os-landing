@@ -84,6 +84,12 @@ export const load: PageDataLoad = async () => {
   const headLinks = [
     `<style>${safeCss}</style>`,
     '<link rel="canonical" href="https://bikeros.co" />',
+    // Fonts críticas del hero (mitigan layout shift por swap de fuentes)
+    '<link rel="preload" as="font" type="font/woff2" href="/fonts/exo-2-latin-800-normal.woff2" crossorigin />',
+    '<link rel="preload" as="font" type="font/woff2" href="/fonts/exo-2-latin-700-normal.woff2" crossorigin />',
+    '<link rel="preload" as="font" type="font/woff2" href="/fonts/exo-2-latin-600-normal.woff2" crossorigin />',
+    '<link rel="preload" as="font" type="font/woff2" href="/fonts/GlacialIndifference-Regular.woff2" crossorigin />',
+    '<link rel="preload" as="font" type="font/woff2" href="/fonts/GlacialIndifference-Bold.woff2" crossorigin />',
     // Favicons
     '<link rel="apple-touch-icon" sizes="57x57" href="/ico/apple-icon-57x57.png" />',
     '<link rel="apple-touch-icon" sizes="60x60" href="/ico/apple-icon-60x60.png" />',

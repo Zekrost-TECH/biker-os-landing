@@ -9,14 +9,14 @@
       font-style: normal;
       font-weight: 400;
       font-display: swap;
-      src: local('Glacial Indifference'), url('/fonts/GlacialIndifference-Regular.woff') format('woff');
+      src: local('Glacial Indifference'), url('/fonts/GlacialIndifference-Regular.woff2') format('woff2'), url('/fonts/GlacialIndifference-Regular.woff') format('woff');
     }
     @font-face {
       font-family: 'Glacial Indifference';
       font-style: normal;
       font-weight: 700;
       font-display: swap;
-      src: local('Glacial Indifference'), url('/fonts/GlacialIndifference-Bold.woff') format('woff');
+      src: local('Glacial Indifference'), url('/fonts/GlacialIndifference-Bold.woff2') format('woff2'), url('/fonts/GlacialIndifference-Bold.woff') format('woff');
     }
 
     /* Exo 2 (self-hosted en /fonts) */
@@ -326,7 +326,7 @@
     }
     .btn-primary {
       background: var(--accent);
-      color: var(--mc-white);
+      color: var(--mc-navy-dark);
       border-color: var(--accent);
       box-shadow: var(--shadow-amber);
     }
