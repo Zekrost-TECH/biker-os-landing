@@ -42,21 +42,28 @@ function Nav() {
     }
   });
 
-  // ── Link activo por scroll ──
+  // ── Link activo por scroll (IntersectionObserver evita forced reflow) ──
   const sections = Array.from(document.querySelectorAll("section[id]"));
   const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>(".nav-links a"));
-  const updateActive = () => {
-    let current = "";
-    sections.forEach((section) => {
-      const sectionTop = (section as HTMLElement).offsetTop - 100;
-      if (window.scrollY >= sectionTop) current = section.getAttribute("id") ?? "";
-    });
+  const setActive = (id: string) => {
     navLinks.forEach((link) => {
-      link.style.color = link.getAttribute("href") === `#${current}` ? "var(--accent)" : "";
+      link.style.color = link.getAttribute("href") === `#${id}` ? "var(--accent)" : "";
     });
   };
-  window.addEventListener("scroll", updateActive, { passive: true });
-  requestAnimationFrame(updateActive);
+  if ("IntersectionObserver" in window && sections.length > 0) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute("id") ?? "";
+            setActive(id);
+          }
+        }
+      },
+      { rootMargin: "-40% 0px -55% 0px" },
+    );
+    sections.forEach((s) => observer.observe(s));
+  }
 
   // ── Scroll suave con offset del nav ──
   document.querySelectorAll('a[href^="#"]').forEach((link) => {

@@ -29,7 +29,7 @@ export function Stats(): NixTemplate {
         </div>
       </div>
     </div>
-    ${islandMarkerHtml("Counters")}
+    ${islandMarkerHtml("Counters", {}, "idle")}
   </section>
   `);
 }

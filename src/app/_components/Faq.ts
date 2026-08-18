@@ -42,7 +42,7 @@ export function Faq(): NixTemplate {
         ${items}
       </div>
     </div>
-    ${islandMarkerHtml("Faq")}
+    ${islandMarkerHtml("Faq", {}, "idle")}
   </section>
   `);
 }

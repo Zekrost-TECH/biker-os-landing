@@ -137,8 +137,8 @@ export function Hero(): NixTemplate {
         </div>
       </div>
     </div>
-    ${islandMarkerHtml("Carousel")}
-    ${islandMarkerHtml("Tilt")}
+    ${islandMarkerHtml("Carousel", {}, "idle")}
+    ${islandMarkerHtml("Tilt", {}, "idle")}
   </section>
   `);
 }

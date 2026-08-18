@@ -70,7 +70,7 @@ export function Pricing(): NixTemplate {
         Todos los planes incluyen 21 días de prueba gratis. Paga con tarjeta, Nequi o PSE y recibe factura electrónica válida ante la DIAN. Sin cláusulas de permanencia.
       </p>
     </div>
-    ${islandMarkerHtml("Pricing")}
+    ${islandMarkerHtml("Pricing", {}, "idle")}
   </section>
   `);
 }

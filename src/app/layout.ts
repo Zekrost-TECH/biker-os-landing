@@ -141,7 +141,7 @@ export default function LandingLayout({ children }: LayoutProps) {
     ${raw(footer)}
     ${islandMarker("ScrollProgress", {}, "load")}
     ${islandMarker("Nav", {}, "load")}
-    ${islandMarker("ScrollReveal", {}, "load")}
+    ${islandMarker("ScrollReveal", {}, "idle")}
     ${islandMarker("SpeedInsights", {}, "load")}
   `;
 }
