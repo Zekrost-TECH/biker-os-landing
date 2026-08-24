@@ -1,9 +1,11 @@
 import { defineConfig } from "vite";
 import { resolve } from "path";
+import nixJsPlugin from '@deijose/vite-plugin-nix-js'
 
 const here = import.meta.dirname;
 
 export default defineConfig({
+  plugins: [nixJsPlugin()],
   publicDir: false,
   build: {
     outDir: resolve(here, "dist/_nix-js"),
