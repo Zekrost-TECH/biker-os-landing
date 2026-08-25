@@ -124,7 +124,7 @@ const noscript = `
     <style>
       .reveal { opacity: 1 !important; transform: none !important; }
       .hero-visual .phone-screen img { opacity: 1 !important; }
-      .hero-visual .phone-screen img:not(:first-child) { display: none; }
+      .hero-visual .phone-screen picture:not(:first-child) { display: none; }
     </style>
   </noscript>
 `;
