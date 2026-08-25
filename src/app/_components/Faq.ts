@@ -11,20 +11,22 @@ export function Faq(): NixTemplate {
   const items = faqItems.map((item, index) => {
     const delay = index % 4;
     const itemClass = `faq-item reveal${delay ? ` reveal-delay-${delay}` : ""}`;
+    const questionId = `faq-question-${index}`;
+    const answerId = `faq-answer-${index}`;
     return html`
       <div class="${itemClass}">
         <button
           class="faq-question"
-          id="faq-question-${index}"
+          id="${questionId}"
           aria-expanded="false"
-          aria-controls="faq-answer-${index}"
+          aria-controls="${answerId}"
         >
           ${item.question}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6"/>
           </svg>
         </button>
-        <div class="faq-answer" id="faq-answer-${index}" role="region" aria-labelledby="faq-question-${index}">
+        <div class="faq-answer" id="${answerId}" role="region" aria-labelledby="${questionId}">
           <p>${item.answer}</p>
         </div>
       </div>
@@ -42,7 +44,7 @@ export function Faq(): NixTemplate {
         ${items}
       </div>
     </div>
-    ${island("Faq", FaqIsland, {}, "load", { ssr: false })}
+    ${island("Faq", FaqIsland, {}, "visible", { ssr: false })}
   </section>
   `;
 }

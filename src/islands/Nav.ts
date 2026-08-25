@@ -13,7 +13,9 @@ function Nav() {
     nav.classList.toggle("scrolled", window.scrollY > 50);
   };
   window.addEventListener("scroll", onScroll, { passive: true });
-  requestAnimationFrame(onScroll);
+  // Diferir el toggle inicial al siguiente frame para evitar forced reflow
+  // durante la hidratación (el layout aún no está estable).
+  requestAnimationFrame(() => requestAnimationFrame(onScroll));
 
   // ── Menú móvil ──
   const toggle = document.getElementById("mobileMenuToggle") as HTMLButtonElement | null;

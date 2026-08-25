@@ -16,7 +16,7 @@ export function Showcase(): NixTemplate {
     width: 413,
     height: 918,
     widths: [343, 480, 640, 686, 800],
-    sizes: "(max-width: 1024px) 260px, 260px",
+    sizes: "260px",
     class: "active",
   });
   const eventosShot = responsiveImg({
@@ -25,7 +25,7 @@ export function Showcase(): NixTemplate {
     width: 343,
     height: 762,
     widths: [343, 480, 640, 686, 800],
-    sizes: "(max-width: 1024px) 260px, 260px",
+    sizes: "260px",
     class: "active",
   });
   const panelShot = responsiveImg({
@@ -34,7 +34,7 @@ export function Showcase(): NixTemplate {
     width: 343,
     height: 762,
     widths: [343, 480, 640, 686, 800],
-    sizes: "(max-width: 1024px) 260px, 260px",
+    sizes: "260px",
     class: "active",
   });
 

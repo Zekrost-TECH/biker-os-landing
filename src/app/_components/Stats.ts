@@ -29,7 +29,7 @@ export function Stats(): NixTemplate {
         </div>
       </div>
     </div>
-    ${island("Counters", Counters, {}, "load", { ssr: false })}
+    ${island("Counters", Counters, {}, "visible", { ssr: false })}
   </section>
   `;
 }

@@ -17,7 +17,7 @@ export function Features(): NixTemplate {
     width: 343,
     height: 762,
     widths: [343, 480, 640, 686, 800],
-    sizes: "(max-width: 1024px) 260px, 260px",
+    sizes: "(max-width: 768px) 90vw, (max-width: 1024px) 280px, 280px",
   });
 
   const cards = featureCards.map((feature, index) => {

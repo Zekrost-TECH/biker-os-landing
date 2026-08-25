@@ -140,7 +140,7 @@ export default function LandingLayout({ children }: LayoutProps): NixTemplate {
     ${footer}
     ${island("ScrollProgress", ScrollProgress, {}, "load", { ssr: false })}
     ${island("Nav", Nav, {}, "load", { ssr: false })}
-    ${island("ScrollReveal", ScrollReveal, {}, "load", { ssr: false })}
-    ${island("SpeedInsights", SpeedInsights, {}, "load", { ssr: false })}
+    ${island("ScrollReveal", ScrollReveal, {}, "idle", { ssr: false })}
+    ${island("SpeedInsights", SpeedInsights, {}, "idle", { ssr: false })}
   `;
 }
