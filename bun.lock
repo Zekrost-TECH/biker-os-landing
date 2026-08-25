@@ -6,7 +6,7 @@
       "name": "biker-os-landing",
       "dependencies": {
         "@deijose/nix-js": "3.5.0",
-        "@deijose/nix-js-kit": "2.4.2",
+        "@deijose/nix-js-kit": "2.4.4",
         "@deijose/vite-plugin-nix-js": "^2.0.2",
         "@vercel/speed-insights": "^2.0.0",
       },
@@ -56,7 +56,7 @@
 
     "@deijose/nix-js-compiler": ["@deijose/nix-js-compiler@1.0.0", "", {}, "sha512-26T+xTJ6FdBkv/Nl9Gqwfh8jz3A4GR1PzbSkwS3FzF9JjM7UTY54/lwmq8ggqK/VVPu6l2ayVT98nsMB6PO/Rg=="],
 
-    "@deijose/nix-js-kit": ["@deijose/nix-js-kit@2.4.2", "", { "dependencies": { "tsx": "^4.23.12" }, "peerDependencies": { "@deijose/nix-js": "^3.5.0", "@deijose/vite-plugin-nix-js": "^2.0.2", "vite": "^7.0.0 || ^8.0.0" }, "optionalPeers": ["@deijose/vite-plugin-nix-js"], "bin": { "nix-js-kit": "bin/nix-js-kit.js" } }, "sha512-CLUk8ITtaKr7aJ5FUgGd5NEvfzGbn1dGdoZrT5inM6IMTJCMDuJglywzZAV7yKzCKotOEZBOsTK6FJyzhukI+A=="],
+    "@deijose/nix-js-kit": ["@deijose/nix-js-kit@2.4.4", "", { "dependencies": { "tsx": "^4.23.12" }, "peerDependencies": { "@deijose/nix-js": "^3.5.0", "@deijose/vite-plugin-nix-js": "^2.0.2", "vite": "^7.0.0 || ^8.0.0" }, "optionalPeers": ["@deijose/vite-plugin-nix-js"], "bin": { "nix-js-kit": "bin/nix-js-kit.js" } }, "sha512-ikLR5vtkV4ModnQKJtbTyqaU91G83JPeN7rws2RErCUEFgmkveX8+kFpPa0HZbUNfwB7xh7F9RYXzgcUhu0RZw=="],
 
     "@deijose/vite-plugin-nix-js": ["@deijose/vite-plugin-nix-js@2.0.2", "", { "dependencies": { "@babel/core": "^7.26.0", "@babel/generator": "^7.26.0", "@babel/parser": "^7.26.0", "@babel/traverse": "^7.26.0", "@babel/types": "^7.26.0", "@deijose/nix-js-compiler": "^1.0.0" }, "peerDependencies": { "@deijose/nix-js": "^3.5.0", "vite": "^7.0.0 || ^8.0.0" } }, "sha512-YSfMlXEEQ0SD6BO3ksSqbfoiNTUeWXzhM+y6wI6GtUwbXnqS6Qf+AYtYSOgh2h8kIsNu9L5QYQTGAH1EzZZF7A=="],
 

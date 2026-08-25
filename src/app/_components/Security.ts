@@ -2,11 +2,10 @@
 // Security — confianza y cifrado
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
+import { html, type NixTemplate } from "@deijose/nix-js";
 
 export function Security(): NixTemplate {
-  return raw(`
+  return html`
   <section class="security" id="seguridad">
     <div class="container">
       <div class="section-header reveal">
@@ -62,5 +61,5 @@ export function Security(): NixTemplate {
       </div>
     </div>
   </section>
-  `);
+  `;
 }

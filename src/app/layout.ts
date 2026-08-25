@@ -2,13 +2,16 @@
 // Root layout — barra de progreso, nav, menú móvil, contenido y footer
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
-import { raw } from "@deijose/nix-js-kit/content";
+import { html, type NixTemplate } from "@deijose/nix-js";
+import { island } from "@deijose/nix-js-kit";
 import type { LayoutProps } from "@deijose/nix-js-kit";
-import { islandMarker } from "./lib/island-marker";
+import ScrollProgress from "../islands/ScrollProgress";
+import Nav from "../islands/Nav";
+import ScrollReveal from "../islands/ScrollReveal";
+import SpeedInsights from "../islands/SpeedInsights";
 import { site } from "./_data/site";
 
-const signupCta = (label: string, className: string) => `
+const signupCta = (label: string, className: string) => html`
   <a href="/crear-club" class="${className}" data-cta-signup>
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
@@ -20,19 +23,19 @@ const signupCta = (label: string, className: string) => `
   </a>
 `;
 
-const whatsappCta = (label: string, className: string, showIcon = true) => `
+const whatsappCta = (label: string, className: string, showIcon = true) => html`
   <a href="${site.whatsappUrl}" class="${className}" data-cta-whatsapp target="_blank" rel="noopener">
-    ${showIcon ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    ${showIcon ? html`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
       <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1Z"/>
       <path d="M14 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1Z"/>
       <path d="M9.5 13.5c.5 1 1.5 1.5 2.5 1.5s2-.5 2.5-1.5"/>
-    </svg>` : ""}
+    </svg>` : null}
     <span>${label}</span>
   </a>
 `;
 
-const nav = `
+const nav = html`
   <nav class="nav" id="nav">
     <div class="container">
       <a href="/" class="nav-logo" aria-label="BikerOS inicio">
@@ -57,7 +60,7 @@ const nav = `
   </nav>
 `;
 
-const mobileMenu = `
+const mobileMenu = html`
   <div class="mobile-menu" id="mobileMenu">
     <a href="#funcionalidades" class="mobile-link">Funcionalidades</a>
     <a href="#como-funciona" class="mobile-link">Cómo funciona</a>
@@ -67,7 +70,7 @@ const mobileMenu = `
   </div>
 `;
 
-const footer = `
+const footer = html`
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -119,29 +122,25 @@ const footer = `
   </footer>
 `;
 
-const noscript = `
-  <noscript>
-    <style>
-      .reveal { opacity: 1 !important; transform: none !important; }
-      .hero-visual .phone-screen img { opacity: 1 !important; }
-      .hero-visual .phone-screen picture:not(:first-child) { display: none; }
-    </style>
-  </noscript>
-`;
-
-export default function LandingLayout({ children }: LayoutProps) {
+export default function LandingLayout({ children }: LayoutProps): NixTemplate {
   return html`
     <div class="scroll-progress" id="scrollProgress"></div>
-    ${raw(noscript)}
-    ${raw(nav)}
-    ${raw(mobileMenu)}
+    <noscript>
+      <style>
+        .reveal { opacity: 1 !important; transform: none !important; }
+        .hero-visual .phone-screen img { opacity: 1 !important; }
+        .hero-visual .phone-screen picture:not(:first-child) { display: none; }
+      </style>
+    </noscript>
+    ${nav}
+    ${mobileMenu}
     <main id="main-content">
       ${children}
     </main>
-    ${raw(footer)}
-    ${islandMarker("ScrollProgress", {}, "load")}
-    ${islandMarker("Nav", {}, "load")}
-    ${islandMarker("ScrollReveal", {}, "idle")}
-    ${islandMarker("SpeedInsights", {}, "load")}
+    ${footer}
+    ${island("ScrollProgress", ScrollProgress, {}, "load", { ssr: false })}
+    ${island("Nav", Nav, {}, "load", { ssr: false })}
+    ${island("ScrollReveal", ScrollReveal, {}, "load", { ssr: false })}
+    ${island("SpeedInsights", SpeedInsights, {}, "load", { ssr: false })}
   `;
 }

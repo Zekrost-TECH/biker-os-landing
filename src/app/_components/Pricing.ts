@@ -3,38 +3,36 @@
 // El toggle mensual/anual lo cablea el island `Pricing`
 // ============================================================================
 
+import { html, type NixTemplate } from "@deijose/nix-js";
+import { island } from "@deijose/nix-js-kit";
 import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
-import { islandMarkerHtml } from "../lib/island-marker";
+import PricingIsland from "../../islands/Pricing";
 import { checkIcon, xIcon, pricingPlans } from "../_data/pricing";
 import { site } from "../_data/site";
 
 export function Pricing(): NixTemplate {
-  const cards = pricingPlans
-    .map((plan) => {
-      const features = plan.features
-        .map((feature) => {
-          const icon = feature.available ? checkIcon : xIcon;
-          return `<li class="${feature.available ? "" : "unavailable"}">${icon} ${feature.text}</li>`;
-        })
-        .join("");
+  const cards = pricingPlans.map((plan) => {
+    const cardClass = `pricing-card${plan.popular ? " popular" : ""} reveal${plan.delay ? ` reveal-delay-${plan.delay}` : ""}`;
+    const features = plan.features.map(
+      (feature) => html`<li class="${feature.available ? "" : "unavailable"}">${feature.available ? raw(checkIcon) : raw(xIcon)} ${feature.text}</li>`,
+    );
 
-      const price = plan.customPrice
-        ? `<span class="custom">${plan.customPrice}</span>`
-        : `<span class="amount" data-monthly="${plan.monthly}" data-annual="${plan.annual}">$${plan.monthly}</span>`;
+    const price = plan.customPrice
+      ? html`<span class="custom">${plan.customPrice}</span>`
+      : html`<span class="amount" data-monthly="${plan.monthly}" data-annual="${plan.annual}">$${plan.monthly}</span>`;
 
-      const cta = plan.selfService
-        ? `<a href="/crear-club" class="${plan.ctaClass}" data-cta-signup>${plan.cta}</a>`
-        : `<a href="${site.whatsappUrl}" class="${plan.ctaClass}" data-cta-whatsapp target="_blank" rel="noopener">${plan.cta}</a>`;
+    const cta = plan.selfService
+      ? html`<a href="/crear-club" class="${plan.ctaClass}" data-cta-signup>${plan.cta}</a>`
+      : html`<a href="${site.whatsappUrl}" class="${plan.ctaClass}" data-cta-whatsapp target="_blank" rel="noopener">${plan.cta}</a>`;
 
-      return `
-      <div class="pricing-card${plan.popular ? " popular" : ""} reveal${plan.delay ? ` reveal-delay-${plan.delay}` : ""}">
-        ${plan.popular ? '<span class="popular-badge">Más popular</span>' : ""}
+    return html`
+      <div class="${cardClass}">
+        ${plan.popular ? html`<span class="popular-badge">Más popular</span>` : null}
         <h3>${plan.name}</h3>
         <p class="description">${plan.description}</p>
         <div class="pricing-price">
           ${price}
-          ${plan.period ? `<span class="period">${plan.period}</span>` : ""}
+          ${plan.period ? html`<span class="period">${plan.period}</span>` : null}
         </div>
         <ul class="pricing-features">
           ${features}
@@ -42,10 +40,9 @@ export function Pricing(): NixTemplate {
         ${cta}
       </div>
     `;
-    })
-    .join("");
+  });
 
-  return raw(`
+  return html`
   <section class="pricing" id="precios">
     <div class="container">
       <div class="section-header reveal">
@@ -70,7 +67,7 @@ export function Pricing(): NixTemplate {
         Todos los planes incluyen 21 días de prueba gratis. Paga con tarjeta, Nequi o PSE y recibe factura electrónica válida ante la DIAN. Sin cláusulas de permanencia.
       </p>
     </div>
-    ${islandMarkerHtml("Pricing", {}, "idle")}
+    ${island("Pricing", PricingIsland, {}, "load", { ssr: false })}
   </section>
-  `);
+  `;
 }

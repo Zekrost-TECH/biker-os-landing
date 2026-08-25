@@ -2,11 +2,10 @@
 // Problem — caos vs BikerOS
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
+import { html, type NixTemplate } from "@deijose/nix-js";
 
 export function Problem(): NixTemplate {
-  return raw(`
+  return html`
   <section class="problem" id="problema">
     <div class="container">
       <div class="section-header reveal">
@@ -109,5 +108,5 @@ export function Problem(): NixTemplate {
       </div>
     </div>
   </section>
-  `);
+  `;
 }

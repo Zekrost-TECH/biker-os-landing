@@ -2,8 +2,8 @@
 // Features — grid de funcionalidades + tarjeta grande "funciona sin internet"
 // ============================================================================
 
+import { html, type NixTemplate } from "@deijose/nix-js";
 import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
 import { featureCards, largeFeature } from "../_data/features";
 import { responsiveImg } from "../lib/responsive-img";
 
@@ -20,23 +20,24 @@ export function Features(): NixTemplate {
     sizes: "(max-width: 1024px) 260px, 260px",
   });
 
-  const cards = featureCards
-    .map(
-      (feature, index) => `
-      <div class="feature-card reveal${index % 4 ? ` reveal-delay-${index % 4}` : ""}">
-        <div class="feature-icon${feature.iconClass ? ` ${feature.iconClass}` : ""}">${feature.icon}</div>
+  const cards = featureCards.map((feature, index) => {
+    const delay = index % 4;
+    const cardClass = `feature-card reveal${delay ? ` reveal-delay-${delay}` : ""}`;
+    const iconClass = `feature-icon${feature.iconClass ? ` ${feature.iconClass}` : ""}`;
+    return html`
+      <div class="${cardClass}">
+        <div class="${iconClass}">${raw(feature.icon)}</div>
         <h3>${feature.title}</h3>
         <p>${feature.description}</p>
       </div>
-    `,
-    )
-    .join("");
+    `;
+  });
 
-  const largeList = largeFeature.listItems
-    .map((item) => `<li>${checkIcon} ${item}</li>`)
-    .join("");
+  const largeList = largeFeature.listItems.map(
+    (item) => html`<li>${raw(checkIcon)} ${item}</li>`,
+  );
 
-  return raw(`
+  return html`
   <section class="features" id="funcionalidades">
     <div class="container">
       <div class="section-header reveal">
@@ -48,7 +49,7 @@ export function Features(): NixTemplate {
         ${cards}
         <div class="feature-card large reveal reveal-delay-3">
           <div class="feature-content">
-            <div class="feature-icon">${largeFeature.icon}</div>
+            <div class="feature-icon">${raw(largeFeature.icon)}</div>
             <h3>${largeFeature.title}</h3>
             <p>${largeFeature.description}</p>
             <ul class="showcase-list">
@@ -62,5 +63,5 @@ export function Features(): NixTemplate {
       </div>
     </div>
   </section>
-  `);
+  `;
 }

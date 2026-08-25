@@ -2,11 +2,10 @@
 // SvgDefs — gradientes SVG reutilizables
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
+import { html, type NixTemplate } from "@deijose/nix-js";
 
 export function SvgDefs(): NixTemplate {
-  return raw(`
+  return html`
   <svg width="0" height="0" style="position: absolute;">
     <defs>
       <linearGradient id="routeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -16,5 +15,5 @@ export function SvgDefs(): NixTemplate {
       </linearGradient>
     </defs>
   </svg>
-  `);
+  `;
 }

@@ -3,10 +3,11 @@
 // La lógica la cablea el island `SignupForm`
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html, type NixTemplate } from "@deijose/nix-js";
+import { island } from "@deijose/nix-js-kit";
 import { raw } from "@deijose/nix-js-kit/content";
 import type { PageMetadata } from "@deijose/nix-js-kit";
-import { islandMarker } from "../lib/island-marker";
+import SignupForm from "../../islands/SignupForm";
 import { site } from "../_data/site";
 
 const checkIcon =
@@ -27,20 +28,18 @@ export const generateMetadata = (): PageMetadata => ({
   robots: "index, follow",
 });
 
-export default function CrearClubPage() {
-  const benefitsHtml = benefits
-    .map(
-      (b) => `
+export default function CrearClubPage(): NixTemplate {
+  const benefitsHtml = benefits.map(
+    (b) => html`
       <li class="signup-benefit">
-        <div class="signup-benefit-icon">${checkIcon}</div>
+        <div class="signup-benefit-icon">${raw(checkIcon)}</div>
         <div>
           <strong>${b.title}</strong>
           <span>${b.text}</span>
         </div>
       </li>
     `,
-    )
-    .join("");
+  );
 
   return html`
   <main class="signup-page">
@@ -65,7 +64,7 @@ export default function CrearClubPage() {
         <div class="signup-benefits">
           <h3>Todo lo que incluye tu prueba</h3>
           <ul>
-            ${raw(benefitsHtml)}
+            ${benefitsHtml}
           </ul>
         </div>
 
@@ -102,11 +101,11 @@ export default function CrearClubPage() {
             <p class="field-error" id="err-password" hidden></p>
           </div>
 
-          ${site.turnstileSiteKey ? raw(`
+          ${site.turnstileSiteKey ? html`
             <div class="form-group turnstile-wrap">
               <div id="turnstileContainer"></div>
             </div>
-          `) : raw("")}
+          ` : null}
 
           <div id="formError" class="form-error" role="alert" hidden></div>
 
@@ -139,10 +138,10 @@ export default function CrearClubPage() {
       </div>
     </section>
   </main>
-  ${islandMarker("SignupForm", {
+  ${island("SignupForm", SignupForm, {
     apiUrl: site.apiUrl,
     adminUrl: site.adminUrl,
     turnstileSiteKey: site.turnstileSiteKey,
-  }, "load")}
+  }, "load", { ssr: false })}
   `;
 }

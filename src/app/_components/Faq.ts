@@ -2,16 +2,17 @@
 // Faq — acordeón estático; el comportamiento lo cablea el island `Faq`
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
-import { islandMarkerHtml } from "../lib/island-marker";
+import { html, type NixTemplate } from "@deijose/nix-js";
+import { island } from "@deijose/nix-js-kit";
+import FaqIsland from "../../islands/Faq";
 import { faqItems } from "../_data/faq";
 
 export function Faq(): NixTemplate {
-  const items = faqItems
-    .map(
-      (item, index) => `
-      <div class="faq-item reveal${index % 4 ? ` reveal-delay-${index % 4}` : ""}">
+  const items = faqItems.map((item, index) => {
+    const delay = index % 4;
+    const itemClass = `faq-item reveal${delay ? ` reveal-delay-${delay}` : ""}`;
+    return html`
+      <div class="${itemClass}">
         <button
           class="faq-question"
           id="faq-question-${index}"
@@ -27,11 +28,10 @@ export function Faq(): NixTemplate {
           <p>${item.answer}</p>
         </div>
       </div>
-    `,
-    )
-    .join("");
+    `;
+  });
 
-  return raw(`
+  return html`
   <section class="faq" id="faq">
     <div class="container">
       <div class="section-header reveal">
@@ -42,7 +42,7 @@ export function Faq(): NixTemplate {
         ${items}
       </div>
     </div>
-    ${islandMarkerHtml("Faq", {}, "idle")}
+    ${island("Faq", FaqIsland, {}, "load", { ssr: false })}
   </section>
-  `);
+  `;
 }

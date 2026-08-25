@@ -2,11 +2,10 @@
 // HowItWorks — 3 pasos
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
+import { html, type NixTemplate } from "@deijose/nix-js";
 
 export function HowItWorks(): NixTemplate {
-  return raw(`
+  return html`
   <section class="how" id="como-funciona">
     <div class="container">
       <div class="section-header reveal">
@@ -32,5 +31,5 @@ export function HowItWorks(): NixTemplate {
       </div>
     </div>
   </section>
-  `);
+  `;
 }

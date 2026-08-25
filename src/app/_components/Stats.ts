@@ -2,12 +2,12 @@
 // Stats — contadores animados (los cablea el island `Counters`)
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
-import { islandMarkerHtml } from "../lib/island-marker";
+import { html, type NixTemplate } from "@deijose/nix-js";
+import { island } from "@deijose/nix-js-kit";
+import Counters from "../../islands/Counters";
 
 export function Stats(): NixTemplate {
-  return raw(`
+  return html`
   <section class="stats">
     <div class="container">
       <div class="stats-grid">
@@ -29,7 +29,7 @@ export function Stats(): NixTemplate {
         </div>
       </div>
     </div>
-    ${islandMarkerHtml("Counters", {}, "idle")}
+    ${island("Counters", Counters, {}, "load", { ssr: false })}
   </section>
-  `);
+  `;
 }

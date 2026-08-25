@@ -3,12 +3,13 @@
 // El carrusel de capturas y el tilt los cablea el island `Carousel`/`Tilt`
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
-import { islandMarkerHtml } from "../lib/island-marker";
+import { html, type NixTemplate } from "@deijose/nix-js";
+import { island } from "@deijose/nix-js-kit";
+import Carousel from "../../islands/Carousel";
+import Tilt from "../../islands/Tilt";
 import { responsiveImg } from "../lib/responsive-img";
 
-const signupCta = `
+const signupCta = html`
   <a href="/crear-club" class="btn btn-lg btn-primary" data-cta-signup>
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
@@ -56,9 +57,9 @@ export function Hero(): NixTemplate {
       widths: [343, 480, 640, 686, 800],
       sizes: "(max-width: 768px) 220px, (max-width: 1024px) 260px, 280px",
     }),
-  ].join("\n            ");
+  ];
 
-  return raw(`
+  return html`
   <section class="hero" id="inicio">
     <div class="route-line">
       <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
@@ -137,8 +138,8 @@ export function Hero(): NixTemplate {
         </div>
       </div>
     </div>
-    ${islandMarkerHtml("Carousel", {}, "idle")}
-    ${islandMarkerHtml("Tilt", {}, "idle")}
+    ${island("Carousel", Carousel, {}, "load", { ssr: false })}
+    ${island("Tilt", Tilt, {}, "load", { ssr: false })}
   </section>
-  `);
+  `;
 }

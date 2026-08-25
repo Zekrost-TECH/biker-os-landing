@@ -2,11 +2,10 @@
 // FinalCta — cierre
 // ============================================================================
 
-import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
+import { html, type NixTemplate } from "@deijose/nix-js";
 
 export function FinalCta(): NixTemplate {
-  return raw(`
+  return html`
   <section class="final-cta">
     <div class="container">
       <div class="final-cta-content reveal">
@@ -25,5 +24,5 @@ export function FinalCta(): NixTemplate {
       </div>
     </div>
   </section>
-  `);
+  `;
 }

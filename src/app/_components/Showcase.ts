@@ -2,8 +2,8 @@
 // Showcase — SOS, rodadas y panel web con capturas dentro de un teléfono
 // ============================================================================
 
+import { html, type NixTemplate } from "@deijose/nix-js";
 import { raw } from "@deijose/nix-js-kit/content";
-import type { NixTemplate } from "@deijose/nix-js";
 import { responsiveImg } from "../lib/responsive-img";
 
 const checkIcon =
@@ -38,7 +38,7 @@ export function Showcase(): NixTemplate {
     class: "active",
   });
 
-  return raw(`
+  return html`
   <section class="showcase" id="showcase">
     <div class="container">
       <div class="section-header reveal">
@@ -51,9 +51,9 @@ export function Showcase(): NixTemplate {
           <h3>SOS en segundos, no en minutos</h3>
           <p>En una emergencia, cada segundo cuenta. BikerOS envía tu ubicación GPS exacta, tipo de sangre, alergias y contacto de emergencia a toda la manada, con un solo toque.</p>
           <ul class="showcase-list">
-            <li>${checkIcon} 6 tipos de emergencia predefinidos</li>
-            <li>${checkIcon} Ubicación GPS en tiempo real</li>
-            <li>${checkIcon} Historial de alertas activas y resueltas</li>
+            <li>${raw(checkIcon)} 6 tipos de emergencia predefinidos</li>
+            <li>${raw(checkIcon)} Ubicación GPS en tiempo real</li>
+            <li>${raw(checkIcon)} Historial de alertas activas y resueltas</li>
           </ul>
         </div>
         <div class="showcase-visual">
@@ -74,9 +74,9 @@ export function Showcase(): NixTemplate {
           <h3>Todas las rodadas, organizadas</h3>
           <p>Olvídate de los "¿a qué hora salimos?" y los "¿quién va a la barredora?". Crea eventos con punto de encuentro, dificultad, RSVP, roles y asistentes confirmados.</p>
           <ul class="showcase-list">
-            <li>${checkIcon} Calendario de rodadas con filtros</li>
-            <li>${checkIcon} RSVP con roles: líder, sweep, rider</li>
-            <li>${checkIcon} Checklist e inventario de rodada</li>
+            <li>${raw(checkIcon)} Calendario de rodadas con filtros</li>
+            <li>${raw(checkIcon)} RSVP con roles: líder, sweep, rider</li>
+            <li>${raw(checkIcon)} Checklist e inventario de rodada</li>
           </ul>
         </div>
         <div class="showcase-visual">
@@ -97,9 +97,9 @@ export function Showcase(): NixTemplate {
           <h3>Panel web para administradores</h3>
           <p>Gestiona miembros, rutas, eventos, puntos de apoyo y suscripciones desde una interfaz profesional. Toma decisiones con datos reales.</p>
           <ul class="showcase-list">
-            <li>${checkIcon} Panel con las cifras de tu club</li>
-            <li>${checkIcon} Crea rutas con paradas en el mapa</li>
-            <li>${checkIcon} Pagos y facturación sin enredos</li>
+            <li>${raw(checkIcon)} Panel con las cifras de tu club</li>
+            <li>${raw(checkIcon)} Crea rutas con paradas en el mapa</li>
+            <li>${raw(checkIcon)} Pagos y facturación sin enredos</li>
           </ul>
         </div>
         <div class="showcase-visual">
@@ -113,5 +113,5 @@ export function Showcase(): NixTemplate {
       </div>
     </div>
   </section>
-  `);
+  `;
 }
