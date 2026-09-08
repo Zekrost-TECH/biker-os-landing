@@ -3,7 +3,7 @@
 // No renderiza nada: cablea el comportamiento sobre el markup estático
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function Nav() {
   const nav = document.getElementById("nav");

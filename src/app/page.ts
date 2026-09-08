@@ -2,8 +2,8 @@
 // Landing page — todas las secciones
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
-import type { PageMetadata } from "@deijose/nix-js-kit";
+import { html } from "@elurjs/core";
+import type { PageMetadata } from "@elurjs/kit";
 import { SvgDefs } from "./_components/SvgDefs";
 import { Hero } from "./_components/Hero";
 import { Marquee } from "./_components/Marquee";
@@ -29,12 +29,18 @@ export const generateMetadata = (): PageMetadata => ({
       "Organiza rodadas, rastrea a tu manada con GPS en vivo y responde a emergencias SOS. Todo tu club en una sola plataforma.",
     url: "https://bikeros.co",
     image: "https://bikeros.co/images/og-image.png",
+    imageWidth: 1200,
+    imageHeight: 630,
   },
   twitter: {
     card: "summary_large_image",
     title: "BikerOS — El sistema operativo para clubes de motos en Colombia",
     description: "Organiza rodadas, rastrea a tu manada con GPS en vivo y responde a emergencias SOS.",
     image: "https://bikeros.co/images/og-image.png",
+  },
+  other: {
+    "og:site_name": "BikerOS",
+    "og:locale": "es_CO",
   },
 });
 

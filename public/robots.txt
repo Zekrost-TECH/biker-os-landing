@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bikeros.co/sitemap-index.xml
+Sitemap: https://bikeros.co/sitemap.xml

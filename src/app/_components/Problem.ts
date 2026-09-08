@@ -2,9 +2,9 @@
 // Problem — caos vs BikerOS
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
+import { html, type ElurTemplate } from "@elurjs/core";
 
-export function Problem(): NixTemplate {
+export function Problem(): ElurTemplate {
   return html`
   <section class="problem" id="problema">
     <div class="container">

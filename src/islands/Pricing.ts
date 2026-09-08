@@ -2,7 +2,7 @@
 // Pricing island — toggle mensual/anual de precios
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function Pricing() {
   const monthlyBtn = document.getElementById("monthlyBtn") as HTMLButtonElement | null;

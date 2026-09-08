@@ -2,7 +2,7 @@
 // SignupForm island — validación, Turnstile y envío del formulario /crear-club
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 interface SignupFormProps {
   apiUrl: string;

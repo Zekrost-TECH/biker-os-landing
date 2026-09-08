@@ -2,9 +2,9 @@
 // SvgDefs — gradientes SVG reutilizables
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
+import { html, type ElurTemplate } from "@elurjs/core";
 
-export function SvgDefs(): NixTemplate {
+export function SvgDefs(): ElurTemplate {
   return html`
   <svg width="0" height="0" style="position: absolute;">
     <defs>

@@ -3,7 +3,7 @@
 // marcadores de disponibilidad de JS
 // ============================================================================
 
-import type { PageDataLoad } from "@deijose/nix-js-kit";
+import type { PageDataLoad } from "@elurjs/kit";
 import { getInlineCss } from "./lib/inline-css";
 import { site } from "./_data/site";
 import { faqItems } from "./_data/faq";
@@ -83,7 +83,7 @@ export const load: PageDataLoad = async () => {
 
   const headLinks = [
     `<style>${safeCss}</style>`,
-    '<link rel="canonical" href="https://bikeros.co" />',
+    // canonical y OpenGraph/Twitter los declara cada página en generateMetadata
     // Fonts críticas del hero (mitigan layout shift por swap de fuentes)
     '<link rel="preload" as="font" type="font/woff2" href="/fonts/exo-2-latin-800-normal.woff2" crossorigin />',
     '<link rel="preload" as="font" type="font/woff2" href="/fonts/exo-2-latin-700-normal.woff2" crossorigin />',
@@ -108,22 +108,6 @@ export const load: PageDataLoad = async () => {
     '<meta name="msapplication-TileColor" content="#ffffff" />',
     '<meta name="msapplication-TileImage" content="/ico/ms-icon-144x144.png" />',
     '<meta name="theme-color" content="#ffffff" />',
-    // OpenGraph
-    '<meta property="og:type" content="website" />',
-    '<meta property="og:site_name" content="BikerOS" />',
-    '<meta property="og:title" content="BikerOS — El sistema operativo para clubes de motos en Colombia" />',
-    '<meta property="og:description" content="Organiza rodadas, rastrea a tu manada con GPS en vivo y responde a emergencias SOS. Todo tu club en una sola plataforma." />',
-    '<meta property="og:url" content="https://bikeros.co" />',
-    '<meta property="og:locale" content="es_CO" />',
-    '<meta property="og:image" content="https://bikeros.co/images/og-image.png" />',
-    '<meta property="og:image:width" content="1200" />',
-    '<meta property="og:image:height" content="630" />',
-    '<meta property="og:image:type" content="image/png" />',
-    // Twitter
-    '<meta name="twitter:card" content="summary_large_image" />',
-    '<meta name="twitter:title" content="BikerOS — El sistema operativo para clubes de motos en Colombia" />',
-    '<meta name="twitter:description" content="Organiza rodadas, rastrea a tu manada con GPS en vivo y responde a emergencias SOS." />',
-    '<meta name="twitter:image" content="https://bikeros.co/images/og-image.png" />',
   ];
 
   return { headScripts, headLinks, site };

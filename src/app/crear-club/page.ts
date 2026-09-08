@@ -3,10 +3,10 @@
 // La lógica la cablea el island `SignupForm`
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { island } from "@deijose/nix-js-kit";
-import { raw } from "@deijose/nix-js-kit/content";
-import type { PageMetadata } from "@deijose/nix-js-kit";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { island } from "@elurjs/kit";
+import { raw } from "@elurjs/kit/content";
+import type { PageMetadata } from "@elurjs/kit";
 import SignupForm from "../../islands/SignupForm";
 import { site } from "../_data/site";
 
@@ -26,9 +26,27 @@ export const generateMetadata = (): PageMetadata => ({
     "Crea tu club en BikerOS gratis por 21 días, sin tarjeta de crédito. Invita a tu manada, organiza tu primera rodada y rueda seguro.",
   canonical: "https://bikeros.co/crear-club",
   robots: "index, follow",
+  openGraph: {
+    type: "website",
+    title: "Crea tu club gratis — BikerOS",
+    description:
+      "Crea tu club en BikerOS gratis por 21 días, sin tarjeta de crédito. Invita a tu manada, organiza tu primera rodada y rueda seguro.",
+    url: "https://bikeros.co/crear-club",
+    image: "https://bikeros.co/images/og-image.png",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Crea tu club gratis — BikerOS",
+    description: "Crea tu club en BikerOS gratis por 21 días, sin tarjeta de crédito.",
+    image: "https://bikeros.co/images/og-image.png",
+  },
+  other: {
+    "og:site_name": "BikerOS",
+    "og:locale": "es_CO",
+  },
 });
 
-export default function CrearClubPage(): NixTemplate {
+export default function CrearClubPage(): ElurTemplate {
   const benefitsHtml = benefits.map(
     (b) => html`
       <li class="signup-benefit">

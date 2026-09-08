@@ -2,8 +2,8 @@
 // 404 — página de error (SSG, SSR y adaptadores)
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
-import type { PageMetadata } from "@deijose/nix-js-kit";
+import { html } from "@elurjs/core";
+import type { PageMetadata } from "@elurjs/kit";
 
 export const generateMetadata = (): PageMetadata => ({
   title: "404 — Te perdiste en la ruta | BikerOS",

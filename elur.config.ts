@@ -1,10 +1,10 @@
-import { defineConfig } from "@deijose/nix-js-kit";
-import { generateSitemap, generateRobots } from "@deijose/nix-js-kit/seo";
-import type { NixKitIntegration } from "@deijose/nix-js-kit";
+import { defineConfig } from "@elurjs/kit";
+import { generateSitemap, generateRobots } from "@elurjs/kit/seo";
+import type { ElurKitIntegration } from "@elurjs/kit";
 
 const SITE_URL = "https://bikeros.co";
 
-const sitemapIntegration: NixKitIntegration = {
+const sitemapIntegration: ElurKitIntegration = {
   name: "bikeros-sitemap",
   build: async (result) => {
     const outDir = (result as { outDir: string }).outDir;

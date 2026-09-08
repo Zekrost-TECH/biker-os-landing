@@ -3,14 +3,14 @@
 // El toggle mensual/anual lo cablea el island `Pricing`
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { island } from "@deijose/nix-js-kit";
-import { raw } from "@deijose/nix-js-kit/content";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { island } from "@elurjs/kit";
+import { raw } from "@elurjs/kit/content";
 import PricingIsland from "../../islands/Pricing";
 import { checkIcon, xIcon, pricingPlans } from "../_data/pricing";
 import { site } from "../_data/site";
 
-export function Pricing(): NixTemplate {
+export function Pricing(): ElurTemplate {
   const cards = pricingPlans.map((plan) => {
     const cardClass = `pricing-card${plan.popular ? " popular" : ""} reveal${plan.delay ? ` reveal-delay-${plan.delay}` : ""}`;
     const features = plan.features.map(

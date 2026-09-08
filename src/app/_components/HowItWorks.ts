@@ -2,9 +2,9 @@
 // HowItWorks — 3 pasos
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
+import { html, type ElurTemplate } from "@elurjs/core";
 
-export function HowItWorks(): NixTemplate {
+export function HowItWorks(): ElurTemplate {
   return html`
   <section class="how" id="como-funciona">
     <div class="container">

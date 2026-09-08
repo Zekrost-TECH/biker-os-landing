@@ -2,7 +2,7 @@
 // Counters island — contadores animados (Rodadas, Km, SOS, días)
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function Counters() {
   const counters = Array.from(document.querySelectorAll("[data-count]"));

@@ -2,7 +2,7 @@
 // Carousel island — carrusel de capturas dentro del teléfono del hero
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function Carousel() {
   const images = Array.from(document.querySelectorAll<HTMLImageElement>(".hero-visual .phone-screen img"));

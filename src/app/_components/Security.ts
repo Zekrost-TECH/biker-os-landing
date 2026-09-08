@@ -2,9 +2,9 @@
 // Security — confianza y cifrado
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
+import { html, type ElurTemplate } from "@elurjs/core";
 
-export function Security(): NixTemplate {
+export function Security(): ElurTemplate {
   return html`
   <section class="security" id="seguridad">
     <div class="container">

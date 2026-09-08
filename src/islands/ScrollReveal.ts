@@ -2,7 +2,7 @@
 // ScrollReveal island — animaciones de aparición al hacer scroll
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function ScrollReveal() {
   const elements = Array.from(document.querySelectorAll(".reveal"));

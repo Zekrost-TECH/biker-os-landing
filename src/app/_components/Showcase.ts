@@ -2,14 +2,14 @@
 // Showcase — SOS, rodadas y panel web con capturas dentro de un teléfono
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { raw } from "@deijose/nix-js-kit/content";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { raw } from "@elurjs/kit/content";
 import { responsiveImg } from "../lib/responsive-img";
 
 const checkIcon =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
-export function Showcase(): NixTemplate {
+export function Showcase(): ElurTemplate {
   const sosShot = responsiveImg({
     src: "/images/screenshots/sos.webp",
     alt: "Pantalla de emergencia SOS en BikerOS",

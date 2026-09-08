@@ -2,6 +2,7 @@ node_modules
 dist
 .dist.tmp-*
 .nix-js
+.elur
 .env
 .env.production
 *.log

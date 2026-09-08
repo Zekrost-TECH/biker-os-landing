@@ -2,7 +2,7 @@
 // Faq island — acordeón de preguntas frecuentes
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function Faq() {
   const items = Array.from(document.querySelectorAll<HTMLElement>(".faq-item"));

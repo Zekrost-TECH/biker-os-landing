@@ -3,8 +3,8 @@
 // El carrusel de capturas y el tilt los cablea el island `Carousel`/`Tilt`
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { island } from "@deijose/nix-js-kit";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { island } from "@elurjs/kit";
 import Carousel from "../../islands/Carousel";
 import Tilt from "../../islands/Tilt";
 import { responsiveImg } from "../lib/responsive-img";
@@ -21,7 +21,7 @@ const signupCta = html`
   </a>
 `;
 
-export function Hero(): NixTemplate {
+export function Hero(): ElurTemplate {
   const shots = [
     responsiveImg({
       src: "/images/screenshots/home.webp",

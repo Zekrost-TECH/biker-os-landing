@@ -2,7 +2,7 @@
 // ScrollProgress island — barra de progreso de lectura arriba de la página
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function ScrollProgress() {
   const bar = document.getElementById("scrollProgress");

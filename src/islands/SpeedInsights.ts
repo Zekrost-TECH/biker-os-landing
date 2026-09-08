@@ -2,7 +2,7 @@
 // SpeedInsights island — inyecta @vercel/speed-insights
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function SpeedInsights() {
   import("@vercel/speed-insights").then((mod) => {

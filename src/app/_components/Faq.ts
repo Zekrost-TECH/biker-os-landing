@@ -2,12 +2,12 @@
 // Faq — acordeón estático; el comportamiento lo cablea el island `Faq`
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { island } from "@deijose/nix-js-kit";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { island } from "@elurjs/kit";
 import FaqIsland from "../../islands/Faq";
 import { faqItems } from "../_data/faq";
 
-export function Faq(): NixTemplate {
+export function Faq(): ElurTemplate {
   const items = faqItems.map((item, index) => {
     const delay = index % 4;
     const itemClass = `faq-item reveal${delay ? ` reveal-delay-${delay}` : ""}`;

@@ -2,9 +2,9 @@
 // FinalCta — cierre
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
+import { html, type ElurTemplate } from "@elurjs/core";
 
-export function FinalCta(): NixTemplate {
+export function FinalCta(): ElurTemplate {
   return html`
   <section class="final-cta">
     <div class="container">

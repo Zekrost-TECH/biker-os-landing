@@ -5,9 +5,9 @@
     "": {
       "name": "biker-os-landing",
       "dependencies": {
-        "@deijose/nix-js": "3.5.0",
-        "@deijose/nix-js-kit": "2.4.4",
-        "@deijose/vite-plugin-nix-js": "^2.0.2",
+        "@elurjs/core": "3.6.2",
+        "@elurjs/kit": "2.4.10",
+        "@elurjs/vite-plugin-elur": "^2.1.0",
         "@vercel/speed-insights": "^2.0.0",
       },
       "devDependencies": {
@@ -52,13 +52,13 @@
 
     "@babel/types": ["@babel/types@7.29.8", "", { "dependencies": { "@babel/helper-string-parser": "^7.29.7", "@babel/helper-validator-identifier": "^7.29.7" } }, "sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg=="],
 
-    "@deijose/nix-js": ["@deijose/nix-js@3.5.0", "", {}, "sha512-BVUtdZIBU3peCxkWHv02gBz9c6UR7C3TTVZMNX7+ioroSBeqCMex0h6IkcImyWPuNT/Awnkc/DWDmkvbhaXCiQ=="],
+    "@elurjs/core": ["@elurjs/core@3.6.2", "", {}, "sha512-wE1pfkqIttEynO5/kn/duRLdery0IZDES82CdRn+wQUj1TjHhy/9COBdC2dMVDwQQbIenaEO6v4NF6S/KeA8yQ=="],
 
-    "@deijose/nix-js-compiler": ["@deijose/nix-js-compiler@1.0.0", "", {}, "sha512-26T+xTJ6FdBkv/Nl9Gqwfh8jz3A4GR1PzbSkwS3FzF9JjM7UTY54/lwmq8ggqK/VVPu6l2ayVT98nsMB6PO/Rg=="],
+    "@elurjs/core-compiler": ["@elurjs/core-compiler@1.0.0", "", {}, "sha512-PG2wWeI9kpRw4oWvtYqIenZn9K7aqkPXkqOjvzVoSS//tkMCy1HOBRd1a6xNiLzSlAZVgyNBl8gyh742yq9PdA=="],
 
-    "@deijose/nix-js-kit": ["@deijose/nix-js-kit@2.4.4", "", { "dependencies": { "tsx": "^4.23.12" }, "peerDependencies": { "@deijose/nix-js": "^3.5.0", "@deijose/vite-plugin-nix-js": "^2.0.2", "vite": "^7.0.0 || ^8.0.0" }, "optionalPeers": ["@deijose/vite-plugin-nix-js"], "bin": { "nix-js-kit": "bin/nix-js-kit.js" } }, "sha512-ikLR5vtkV4ModnQKJtbTyqaU91G83JPeN7rws2RErCUEFgmkveX8+kFpPa0HZbUNfwB7xh7F9RYXzgcUhu0RZw=="],
+    "@elurjs/kit": ["@elurjs/kit@2.4.10", "", { "dependencies": { "tsx": "^4.23.12" }, "peerDependencies": { "@elurjs/core": "^3.5.1", "@elurjs/vite-plugin-elur": "^2.0.2", "vite": "^7.0.0 || ^8.0.0" }, "optionalPeers": ["@elurjs/vite-plugin-elur"], "bin": { "elur-kit": "bin/elur-kit.js" } }, "sha512-+qs+IJ6Bku2dh1zXpj9kDNrrkH0m8nae6SKu7SquTs/9DHboA07D6WtszTpCAqnqY0yqtO8zhJGOvNF5n3DOUg=="],
 
-    "@deijose/vite-plugin-nix-js": ["@deijose/vite-plugin-nix-js@2.0.2", "", { "dependencies": { "@babel/core": "^7.26.0", "@babel/generator": "^7.26.0", "@babel/parser": "^7.26.0", "@babel/traverse": "^7.26.0", "@babel/types": "^7.26.0", "@deijose/nix-js-compiler": "^1.0.0" }, "peerDependencies": { "@deijose/nix-js": "^3.5.0", "vite": "^7.0.0 || ^8.0.0" } }, "sha512-YSfMlXEEQ0SD6BO3ksSqbfoiNTUeWXzhM+y6wI6GtUwbXnqS6Qf+AYtYSOgh2h8kIsNu9L5QYQTGAH1EzZZF7A=="],
+    "@elurjs/vite-plugin-elur": ["@elurjs/vite-plugin-elur@2.1.0", "", { "dependencies": { "@babel/core": "^7.26.0", "@babel/generator": "^7.26.0", "@babel/parser": "^7.26.0", "@babel/traverse": "^7.26.0", "@babel/types": "^7.26.0", "@elurjs/core-compiler": "^1.0.0" }, "peerDependencies": { "@elurjs/core": "^3.5.0", "vite": "^7.0.0 || ^8.0.0" } }, "sha512-75dogRbi7DbQRcoGVKJWSEoon51EvE54pixqi+2KPFWzAqZLVxHqFhIjhi3sVdK76VFl2t+o9kG4iLCHjbIIMg=="],
 
     "@emnapi/runtime": ["@emnapi/runtime@1.11.3", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="],
 

@@ -2,11 +2,11 @@
 // Stats — contadores animados (los cablea el island `Counters`)
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { island } from "@deijose/nix-js-kit";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { island } from "@elurjs/kit";
 import Counters from "../../islands/Counters";
 
-export function Stats(): NixTemplate {
+export function Stats(): ElurTemplate {
   return html`
   <section class="stats">
     <div class="container">

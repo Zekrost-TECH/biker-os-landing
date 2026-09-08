@@ -2,9 +2,9 @@
 // Root layout — barra de progreso, nav, menú móvil, contenido y footer
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { island } from "@deijose/nix-js-kit";
-import type { LayoutProps } from "@deijose/nix-js-kit";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { island } from "@elurjs/kit";
+import type { LayoutProps } from "@elurjs/kit";
 import ScrollProgress from "../islands/ScrollProgress";
 import Nav from "../islands/Nav";
 import ScrollReveal from "../islands/ScrollReveal";
@@ -122,7 +122,7 @@ const footer = html`
   </footer>
 `;
 
-export default function LandingLayout({ children }: LayoutProps): NixTemplate {
+export default function LandingLayout({ children }: LayoutProps): ElurTemplate {
   return html`
     <div class="scroll-progress" id="scrollProgress"></div>
     <noscript>

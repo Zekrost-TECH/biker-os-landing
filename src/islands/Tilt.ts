@@ -2,7 +2,7 @@
 // Tilt island — parallax del teléfono del hero al mover el mouse
 // ============================================================================
 
-import { html } from "@deijose/nix-js";
+import { html } from "@elurjs/core";
 
 function Tilt() {
   const phone = document.getElementById("heroPhone") as HTMLElement | null;

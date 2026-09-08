@@ -2,15 +2,15 @@
 // Features — grid de funcionalidades + tarjeta grande "funciona sin internet"
 // ============================================================================
 
-import { html, type NixTemplate } from "@deijose/nix-js";
-import { raw } from "@deijose/nix-js-kit/content";
+import { html, type ElurTemplate } from "@elurjs/core";
+import { raw } from "@elurjs/kit/content";
 import { featureCards, largeFeature } from "../_data/features";
 import { responsiveImg } from "../lib/responsive-img";
 
 const checkIcon =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
-export function Features(): NixTemplate {
+export function Features(): ElurTemplate {
   const loginShot = responsiveImg({
     src: "/images/screenshots/login.webp",
     alt: "App BikerOS funcionando offline",
