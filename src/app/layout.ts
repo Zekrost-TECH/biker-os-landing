@@ -24,7 +24,7 @@ const signupCta = (label: string, className: string) => html`
 `;
 
 const whatsappCta = (label: string, className: string, showIcon = true) => html`
-  <a href="${site.whatsappUrl}" class="${className}" data-cta-whatsapp target="_blank" rel="noopener">
+  <a href="${site.whatsappUrl}" class="${className}" data-cta-whatsapp target="_blank" rel="noopener noreferrer">
     ${showIcon ? html`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
       <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1Z"/>
@@ -80,7 +80,7 @@ const footer = html`
           </a>
           <p>El sistema operativo para clubs de motos en Colombia. Organiza rodadas, protege a tu manada y construye el legado de tu club.</p>
           <div class="footer-social">
-            <a href="${site.whatsappUrl}" aria-label="WhatsApp" data-cta-whatsapp target="_blank" rel="noopener">
+            <a href="${site.whatsappUrl}" aria-label="WhatsApp" data-cta-whatsapp target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
               </svg>
@@ -108,9 +108,9 @@ const footer = html`
         <div class="footer-col">
           <h3>Contacto</h3>
           <ul>
-            <li><a href="${site.whatsappUrl}" data-cta-whatsapp target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="${site.whatsappUrl}" data-cta-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             <li><a href="mailto:contacto@zekrost.com">contacto@zekrost.com</a></li>
-            <li><a href="https://zekrost.com" target="_blank" rel="noopener">Zekrost</a></li>
+            <li><a href="https://zekrost.com" target="_blank" rel="noopener noreferrer">Zekrost</a></li>
           </ul>
         </div>
       </div>

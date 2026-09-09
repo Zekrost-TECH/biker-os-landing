@@ -132,7 +132,7 @@ export default function CrearClubPage(): ElurTemplate {
           </button>
 
           <p class="signup-note">
-            Al crear tu club aceptas nuestra <a href="https://politica-de-privacidad.bikeros.co/" target="_blank">Política de privacidad</a>.
+            Al crear tu club aceptas nuestra <a href="https://politica-de-privacidad.bikeros.co/" target="_blank" rel="noopener noreferrer">Política de privacidad</a>.
             Solo usamos tu email para proteger tu cuenta: nunca vemos los datos de tu tarjeta.
           </p>
         </form>

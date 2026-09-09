@@ -90,6 +90,8 @@ export const load: PageDataLoad = async () => {
     '<link rel="preload" as="font" type="font/woff2" href="/fonts/exo-2-latin-600-normal.woff2" crossorigin />',
     '<link rel="preload" as="font" type="font/woff2" href="/fonts/GlacialIndifference-Regular.woff2" crossorigin />',
     '<link rel="preload" as="font" type="font/woff2" href="/fonts/GlacialIndifference-Bold.woff2" crossorigin />',
+    // Hero image (LCP): preload de la captura principal del teléfono
+    '<link rel="preload" as="image" href="/images/screenshots/home.webp" fetchpriority="high" />',
     // Favicons
     '<link rel="apple-touch-icon" sizes="57x57" href="/ico/apple-icon-57x57.png" />',
     '<link rel="apple-touch-icon" sizes="60x60" href="/ico/apple-icon-60x60.png" />',

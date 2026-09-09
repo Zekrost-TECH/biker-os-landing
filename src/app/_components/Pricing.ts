@@ -23,7 +23,7 @@ export function Pricing(): ElurTemplate {
 
     const cta = plan.selfService
       ? html`<a href="/crear-club" class="${plan.ctaClass}" data-cta-signup>${plan.cta}</a>`
-      : html`<a href="${site.whatsappUrl}" class="${plan.ctaClass}" data-cta-whatsapp target="_blank" rel="noopener">${plan.cta}</a>`;
+      : html`<a href="${site.whatsappUrl}" class="${plan.ctaClass}" data-cta-whatsapp target="_blank" rel="noopener noreferrer">${plan.cta}</a>`;
 
     return html`
       <div class="${cardClass}">
